@@ -1,0 +1,7 @@
+question,analysis,term,OR,CI_low,CI_high,p,n,note
+A. Load (primary),Conditional logit (within-person),length (+1),0.6188730441835653,0.5506532564914222,0.6955445015569419,8.107259268606244e-16,40,Within-person effect
+A. Load (primary),Binomial GEE (marginal mean),length (+1),0.7830114053576821,0.709264843483123,0.8644258439616306,1.2555907095272936e-06,40,Population mean (mixed with selection)
+A. Load (secondary: completed sequences),Conditional logit (attempts),length (+1),0.4695757484789175,0.4060371046093166,0.5430572256978805,2.1801240908640866e-24,40,Probability of completing the sequence without error; within-person effect
+B. Serial position,Conditional logit (within-person),length (+1),0.6228900895403887,0.5516910998396056,0.7032777287152817,2.109058931840454e-14,40,Both terms fitted simultaneously; position adjusted for length
+B. Serial position,Conditional logit (within-person),position (+1),0.8896672218481172,0.822745551836795,0.9620322636371489,0.00338856129892637,40,Both terms fitted simultaneously; position adjusted for length
+C. Time–accuracy (secondary),LMM on log(time),correct (1 vs 0),0.8012282869794672,0.7381192432323616,0.8697331410095198,1.1947911826112457e-07,40,"Ratio of medians (exp beta); adjusted for length, position and pos1"

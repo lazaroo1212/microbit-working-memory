@@ -1,0 +1,5 @@
+{
+  "duplicate_folder": "<folder>",
+  "duplicate_file": "<file name without extension>",
+  "invalid_row_key": "<folder>|<file name>"
+}
